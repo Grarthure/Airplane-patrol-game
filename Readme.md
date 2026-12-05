@@ -18,6 +18,3 @@ A fast-paced retro pixel-art arcade shooter set in a vibrant cosmic environment.
 | **Barrel Roll** | `Left Click` |
 | **Boost** | `Hold` |
 | **Fire** | `Right Click (RMB)` or `F` |
-
-## 📄 License
-MIT
