@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+    <div id="app">
+  <canvas id="glCanvas"></canvas>
+  <canvas id="hudCanvas"></canvas>
+
+  <!-- Loading Overlay -->
+  <div id="loader">
+    <div class="loader-box">
+      <div class="loader-title">DUSK PATROL</div>
+      <div class="loader-sub">CHARTING EXOPLANET SECTOR 09</div>
+      <div class="bar-frame">
+        <div id="barFill"></div>
+      </div>
+      <div id="barLabel">INITIALIZING WORKERS... 0%</div>
+    </div>
+  </div>
+
+  <!-- Compact Top Score Strip -->
+  <div id="scoreBar" class="hidden">
+    <div class="score-cell">
+      <span class="lbl">SCORE</span>
+      <span id="scoreVal" class="val">00000</span>
+    </div>
+    <div class="score-cell">
+      <span class="lbl">COMBO</span>
+      <span id="comboVal" class="val accent">x1</span>
+    </div>
+    <div class="score-cell">
+      <span class="lbl">KILLS</span>
+      <span id="killsVal" class="val">0</span>
+    </div>
+  </div>
+
+  <!-- Title Card -->
+  <div id="titleCard" class="hidden">
+    <div class="title-main">DUSK PATROL</div>
+    <div class="title-sub">OUTER RIM — RINGED GIANT DUSK</div>
+    <div class="title-prompt">MOVE MOUSE OR TOUCH TO LAUNCH — DESTROY DRONES &amp; OBELISKS</div>
+  </div>
+
+  <!-- Bottom Control Strip -->
+  <div id="bottomBar" class="hidden">
+    <div class="hints">
+      <span class="badge" id="viewBadge">CHASE</span>
+      <span><kbd>SPACE</kbd> VIEW</span>
+      <span><kbd>MOUSE</kbd>/<kbd>WASD</kbd> FLY</span>
+      <span><kbd>CLICK</kbd> ROLL</span>
+      <span><kbd>HOLD</kbd> BOOST</span>
+      <span><kbd>RMB</kbd>/<kbd>F</kbd> FIRE</span>
+    </div>
+    <div class="right-strip">
+      <div class="missile-strip" id="missileStrip" title="Homing Missiles">
+        <span class="msl-pip ready"></span>
+        <span class="msl-pip ready"></span>
+        <span class="msl-pip ready"></span>
+        <span class="msl-pip ready"></span>
+        <span class="msl-count" id="mslCount">4/4</span>
+      </div>
+      <button id="soundBtn" type="button" aria-label="Toggle Sound">SFX: OFF</button>
+    </div>
+  </div>
+
+  <!-- Touch Controls -->
+  <div id="touchLayer" class="hidden">
+    <div id="touchPad">
+      <div id="touchKnob"></div>
+      <span class="pad-label">FLY</span>
+    </div>
+    <div class="touch-btns">
+      <button id="tView" type="button">VIEW</button>
+      <button id="tRoll" type="button">ROLL</button>
+      <button id="tAb" type="button">BOOST</button>
+      <button id="tFire" type="button" class="fire-btn">FIRE</button>
+    </div>
+  </div>
+</div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
